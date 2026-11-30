@@ -1,6 +1,9 @@
 <?php
 
-
+/**
+ * Renvoie la liste des derniers articles publiés
+ * @return array Collection d'articles
+ */
 function get_derniers_articles() {
     return [
         [
@@ -24,7 +27,10 @@ function get_derniers_articles() {
     ];
 }
 
-
+/**
+ * Renvoie la liste des catégories disponibles pour le filtrage
+ * @return array Collection des catégories
+ */
 function get_categories() {
     return [
         ['id' => 1, 'libelle' => 'Développement'],

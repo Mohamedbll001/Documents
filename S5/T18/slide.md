@@ -3,7 +3,7 @@
 - **Auteur :** Mohamed EL HARRAS
 - **Session de réalisation :** S5
 - **Session préparée :** S6 — Persistance des données et MySQL
-- **Lien public de la slide :** [https://docs.google.com/presentation/d/13q17s5OZvA1opPAyEeeBlr2M3z0sJz16bcBwKGyL4gM/edit?slide=id.p1#slide=id.p1]
+- **Lien public de la slide :** [https://docs.google.com/presentation/d/1LGWP_op6yz06egatQKwuqMUY8rUTf3Cc5SK5pta_tfI/edit?usp=sharing]
 
 ## Synthèse de ma veille technologique
 

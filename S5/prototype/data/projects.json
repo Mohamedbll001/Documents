@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Portfolio Website",
+        "description": "A personal portfolio to showcase my skills and projects.",
+        "icon": "assest/icons/portfolio (1).png",
+        "link": "landing/landing.html"
+    },
+    {
+        "title": "Landing Page",
+        "description": "A responsive landing page built with HTML and CSS.",
+        "icon": "assest/icons/architecture-and-city.png",
+        "link": ""
+    },
+    {
+        "title": "Login Page",
+        "description": "A modern login interface with responsive design.",
+        "icon": "assest/icons/user.png",
+        "link": ""
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "label": "Instagram",
+        "icon": "assest/icons/instagram.png",
+        "url": "#"
+    },
+    {
+        "label": "YouTube",
+        "icon": "assest/icons/youtube.png",
+        "url": "#"
+    },
+    {
+        "label": "Portfolio",
+        "icon": "assest/icons/portfolio.png",
+        "url": "#"
+    }
+]

@@ -16,7 +16,6 @@
         <img src="assest/img/logo.png" alt="GOSLINE logo" class="logo-img" />
         <b>GOS<span>LINE</span></b>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
     <div class="nav-menu" id="navMenu">
       <nav class="nav-links">
         <a href="#features">Features</a>
